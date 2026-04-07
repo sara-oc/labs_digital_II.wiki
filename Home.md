@@ -7,10 +7,10 @@ Aquí encontrarás el detalle de cada práctica desarrollada:
 
 ## Laboratorios
 
-- [Laboratorio 1](../../wiki/Laboratorio-1)  
+- [Laboratorio 1](https://github.com/sara-oc/labs_digital_II/wiki/Laboratorio-1)  
   Juego de reflejos que mide la velocidad de reacción del jugador.
 
-- [Laboratorio 2](../../wiki/Laboratorio-2)  
+- [Laboratorio 2](https://github.com/sara-oc/labs_digital_II/wiki/Laboratorio-2)  
   Brazo robótico tipo retroexcavadora controlado con servos, botones y potenciómetros.
 
 ---
