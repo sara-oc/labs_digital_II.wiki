@@ -92,7 +92,7 @@ Se implementan filtros en cascada para mejorar la calidad de la señal:
 
 ---
 
-## 💾 Almacenamiento de Datos
+## Almacenamiento de Datos
 
 Los datos se guardan en la memoria interna del ESP32 en un archivo:
 
@@ -110,7 +110,7 @@ cruda,filtrada
 
 ---
 
-## ⚠️ Problemas Encontrados
+## Problemas Encontrados
 
 * Ruido en la señal del ADC
 * Lecturas inestables del LM35
