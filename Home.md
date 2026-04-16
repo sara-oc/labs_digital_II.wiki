@@ -13,6 +13,8 @@ Aquí encontrarás el detalle de cada práctica desarrollada:
 - [Laboratorio 2](https://github.com/sara-oc/labs_digital_II/wiki/Laboratorio-2)  
   Brazo robótico tipo retroexcavadora controlado con servos, botones y potenciómetros.
 
+- [Laboratorio 3](https://github.com/sara-oc/labs_digital_II/wiki/Laboratorio-3)  
+  Sistema de adquisición de señal análoga.
 ---
 
 ## Descripción general
